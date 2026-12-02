@@ -1,0 +1,5 @@
+# Personal puzzle inputs (at any directory depth).
+input*.txt
+
+# Compiled Java files.
+*.class
